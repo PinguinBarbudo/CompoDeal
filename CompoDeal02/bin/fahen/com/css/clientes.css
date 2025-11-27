@@ -1,0 +1,88 @@
+/* Estilos específicos para a área administrativa */
+
+.admin-sidebar {
+    -fx-background-color: #34495e;
+    -fx-border-color: #2c3e50;
+    -fx-border-width: 0 1 0 0;
+}
+
+.admin-header {
+    -fx-alignment: center;
+    -fx-background-color: #2c3e50;
+}
+
+.admin-icon {
+    -fx-font-size: 32px;
+    -fx-padding: 0 0 10 0;
+}
+
+.admin-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.admin-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #bdc3c7;
+}
+
+.admin-modules {
+    -fx-padding: 20 15 20 15;
+}
+
+.module-category {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #95a5a6;
+    -fx-padding: 15 0 5 0;
+}
+
+.admin-menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ecf0f1;
+    -fx-font-size: 14px;
+    -fx-padding: 12 15;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-alignment: center-left;
+    -fx-cursor: hand;
+    -fx-content-display: left;
+}
+
+.admin-menu-button:hover {
+    -fx-background-color: #3d566e;
+    -fx-text-fill: #3498db;
+}
+
+.admin-menu-button.active {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.admin-content-area {
+    -fx-background-color: #f8f9fa;
+}
+
+.welcome-content {
+    -fx-background-color: white;
+}
+
+.back-button {
+    -fx-background-color: #95a5a6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 15;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-alignment: center;
+}
+
+.back-button:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+.admin-footer {
+    -fx-alignment: center;
+}
